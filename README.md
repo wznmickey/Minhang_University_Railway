@@ -1,3 +1,5 @@
+https://github.com/wznmickey/OpenRailwaySchool 为更加可视化和可维护的版本，请移步。
+
 一个覆盖上海闵行高校及交大各校区的铁路系统。
 A railway system among universities in Minhang, Shanghai.
 
